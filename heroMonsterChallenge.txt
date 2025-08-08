@@ -1,0 +1,21 @@
+﻿int heroLifePoints = 10;
+int monsterLifePoints = 10;
+
+Random attack = new();
+
+do
+{
+  int attackValue = attack.Next(1, 11);
+  monsterLifePoints -= attackValue;
+  Console.WriteLine($"Monster was damaged and lost {attackValue} health and now has {monsterLifePoints} health.");
+
+  if (monsterLifePoints <= 0) continue;
+ 
+  attackValue = attack.Next(1, 11);
+  heroLifePoints -= attackValue;
+  Console.WriteLine($"Hero was damaged and lost {attackValue} health and now has {heroLifePoints} health.");
+
+  if (heroLifePoints <= 0) continue;
+} while (heroLifePoints > 0 && monsterLifePoints > 0);
+
+Console.WriteLine(heroLifePoints > monsterLifePoints ? "Hero wins!": "Monster wins!");

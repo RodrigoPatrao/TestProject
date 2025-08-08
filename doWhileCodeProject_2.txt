@@ -1,0 +1,15 @@
+﻿Console.Clear();
+
+string[] roles = ["Administrator", "Manager", "User"];
+string? userInput;
+
+Console.WriteLine("Enter your role name (Administrator, Manager, or User):");
+
+do
+{
+  userInput = Console.ReadLine();
+  if (!roles.Contains(userInput))
+    Console.WriteLine($"The role name that you entered, \"{ userInput}\", is not valid. Enter your role name (Administrator, Manager, or User)");
+} while (!roles.Contains(userInput));
+
+Console.WriteLine($"Your input value ({userInput}) has been accepted.");

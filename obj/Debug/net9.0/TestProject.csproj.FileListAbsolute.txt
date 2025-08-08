@@ -1,0 +1,14 @@
+C:\csharp\TestProject\bin\Debug\net9.0\TestProject.exe
+C:\csharp\TestProject\bin\Debug\net9.0\TestProject.deps.json
+C:\csharp\TestProject\bin\Debug\net9.0\TestProject.runtimeconfig.json
+C:\csharp\TestProject\bin\Debug\net9.0\TestProject.dll
+C:\csharp\TestProject\bin\Debug\net9.0\TestProject.pdb
+C:\csharp\TestProject\obj\Debug\net9.0\TestProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\csharp\TestProject\obj\Debug\net9.0\TestProject.AssemblyInfoInputs.cache
+C:\csharp\TestProject\obj\Debug\net9.0\TestProject.AssemblyInfo.cs
+C:\csharp\TestProject\obj\Debug\net9.0\TestProject.csproj.CoreCompileInputs.cache
+C:\csharp\TestProject\obj\Debug\net9.0\TestProject.dll
+C:\csharp\TestProject\obj\Debug\net9.0\refint\TestProject.dll
+C:\csharp\TestProject\obj\Debug\net9.0\TestProject.pdb
+C:\csharp\TestProject\obj\Debug\net9.0\TestProject.genruntimeconfig.cache
+C:\csharp\TestProject\obj\Debug\net9.0\ref\TestProject.dll

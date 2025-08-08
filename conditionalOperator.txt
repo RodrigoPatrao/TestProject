@@ -1,0 +1,3 @@
+﻿int flip = new Random().Next(0, 2);
+
+Console.WriteLine((flip == 0) ? "Heads" : "Tails");
